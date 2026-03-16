@@ -1,0 +1,21 @@
+{
+    "masterNotebookId": "8a659eb3-315b-4d7f-b7aa-48fb04bf4eb0",
+    "masterNotebookUrl": "https://notebooklm.google.com/notebook/8a659eb3-315b-4d7f-b7aa-48fb04bf4eb0",
+    "isCentralized": true,
+    "notebookMap": {
+        "language": {
+            "grammar": null,
+            "scenarios": null,
+            "interviews": null,
+            "meetings": null
+        },
+        "industries": {
+            "Tech": null,
+            "Education": null,
+            "Business": null,
+            "Marketing": null,
+            "Health": null,
+            "Gastronomy": null
+        }
+    }
+}

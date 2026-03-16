@@ -1,0 +1,26 @@
+{
+  "professional:nds": {
+    "level": "basic",
+    "avgScore": 45,
+    "sessionCount": 22,
+    "lastUpdated": "2026-03-16T03:43:12.048Z"
+  },
+  "professional:grammar": {
+    "level": "advanced",
+    "avgScore": 94,
+    "sessionCount": 10,
+    "lastUpdated": "2026-03-16T00:30:12.223Z"
+  },
+  "executive professional:nds": {
+    "level": "advanced",
+    "avgScore": 86,
+    "sessionCount": 6,
+    "lastUpdated": "2026-03-14T05:23:25.830Z"
+  },
+  "executive professional:hpas": {
+    "level": "basic",
+    "avgScore": 65,
+    "sessionCount": 99,
+    "lastUpdated": "2026-03-14T05:24:29.068Z"
+  }
+}

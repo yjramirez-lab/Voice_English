@@ -1,0 +1,2475 @@
+[
+  {
+    "id": "1773445716016-0p45zm",
+    "timestamp": "2026-03-13T23:48:36.016Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "executive",
+      "tension": 10,
+      "latency": 150
+    }
+  },
+  {
+    "id": "1773455081513-1n7pdo",
+    "timestamp": "2026-03-14T02:24:41.513Z",
+    "module": "simulation",
+    "profile": {
+      "role": "Master Chef",
+      "industry": "Gastronomy"
+    },
+    "metrics": {
+      "composure": 88,
+      "latency": 120
+    }
+  },
+  {
+    "id": "demo-batch-1",
+    "timestamp": "2026-03-14T02:25:00.000Z",
+    "module": "flow",
+    "profile": {
+      "role": "Master Chef",
+      "industry": "Gastronomy"
+    },
+    "metrics": {
+      "composure": 92,
+      "latency": 110
+    }
+  },
+  {
+    "id": "demo-batch-2",
+    "timestamp": "2026-03-14T02:26:00.000Z",
+    "module": "simulation",
+    "profile": {
+      "role": "Master Chef",
+      "industry": "Gastronomy"
+    },
+    "metrics": {
+      "composure": 85,
+      "latency": 130
+    }
+  },
+  {
+    "id": "demo-batch-3",
+    "timestamp": "2026-03-14T02:27:00.000Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Master Chef",
+      "industry": "Gastronomy"
+    },
+    "metrics": {
+      "composure": 95,
+      "latency": 95
+    }
+  },
+  {
+    "id": "demo-batch-4",
+    "timestamp": "2026-03-14T02:28:00.000Z",
+    "module": "written",
+    "profile": {
+      "role": "Master Chef",
+      "industry": "Gastronomy"
+    },
+    "metrics": {
+      "composure": 90,
+      "latency": 105
+    }
+  },
+  {
+    "id": "1773456098500-pnmxav",
+    "timestamp": "2026-03-14T02:41:38.500Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 80,
+      "phraseLevel": "C1",
+      "phraseFocus": "Hedging Language"
+    }
+  },
+  {
+    "id": "1773456120038-o6wy80",
+    "timestamp": "2026-03-14T02:42:00.038Z",
+    "module": "fundamentals",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "exerciseType": "grammar",
+      "difficulty": "medium",
+      "correct": 1,
+      "cefrTarget": "B2"
+    }
+  },
+  {
+    "id": "1773456124670-4rlprf",
+    "timestamp": "2026-03-14T02:42:04.670Z",
+    "module": "fundamentals",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "exerciseType": "grammar",
+      "difficulty": "medium",
+      "correct": 1,
+      "cefrTarget": "B2"
+    }
+  },
+  {
+    "id": "1773456127417-qp5n3d",
+    "timestamp": "2026-03-14T02:42:07.417Z",
+    "module": "fundamentals",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "exerciseType": "grammar",
+      "difficulty": "medium",
+      "correct": 1,
+      "cefrTarget": "B2"
+    }
+  },
+  {
+    "id": "1773456787810-n77z18",
+    "timestamp": "2026-03-14T02:53:07.810Z",
+    "module": "fundamentals",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "exerciseType": "vocabulary",
+      "difficulty": "medium",
+      "correct": 1,
+      "cefrTarget": "B2"
+    }
+  },
+  {
+    "id": "1773463685829-d7grut",
+    "timestamp": "2026-03-14T04:48:05.829Z",
+    "module": "simulation",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "difficulty": "Normal",
+      "skills": [],
+      "mri": 84.2,
+      "cefr": "B2",
+      "metrics": {
+        "communication": 0,
+        "voice": 0,
+        "professionalism": 0,
+        "performance": 0
+      }
+    },
+    "metrics": {
+      "score": 72,
+      "cefr": "B2"
+    },
+    "detailedMetrics": {
+      "communication": {
+        "fluency": 68,
+        "grammar": 75,
+        "clarity": 70,
+        "coherence": 74
+      },
+      "voice": {
+        "tone": 65,
+        "confidence": 60,
+        "volume": 80,
+        "speed": 70
+      },
+      "professionalism": {
+        "organization": 72,
+        "context": 70,
+        "problemSolving": 65
+      },
+      "performance": {
+        "responseTime": 85,
+        "adaptation": 60,
+        "pressure": 55
+      }
+    },
+    "transcript": "We need to ensure Strategic Alignment by using a hybrid approach. This will allow us to create a Scalable solution that we can Leverage across the entire organization. This minimizes the risk while keeping the project on track for the 10 AM deadline. Thank you."
+  },
+  {
+    "id": "1773463813083-46ya4q",
+    "timestamp": "2026-03-14T04:50:13.083Z",
+    "module": "simulation",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "difficulty": "Normal",
+      "skills": [],
+      "mri": 84.2,
+      "cefr": "B2",
+      "metrics": {
+        "communication": 0,
+        "voice": 0,
+        "professionalism": 0,
+        "performance": 0
+      },
+      "activeGoals": [
+        "Optimize Turnaround Time (TAT) to < 30s",
+        "Maintain daily neural flow streak"
+      ]
+    },
+    "metrics": {
+      "score": 72,
+      "cefr": "B2"
+    },
+    "detailedMetrics": {
+      "communication": {
+        "fluency": 68,
+        "grammar": 75,
+        "clarity": 70,
+        "coherence": 74
+      },
+      "voice": {
+        "tone": 65,
+        "confidence": 60,
+        "volume": 80,
+        "speed": 70
+      },
+      "professionalism": {
+        "organization": 72,
+        "context": 70,
+        "problemSolving": 65
+      },
+      "performance": {
+        "responseTime": 85,
+        "adaptation": 60,
+        "pressure": 55
+      }
+    },
+    "transcript": "To ensure Strategic Alignment, we will implement a Scalable solution that allows us to Leverage our current infrastructure without breaking the budget. This Frictionless approach ensures Operational Excellence and high Velocity. This will also improve our operational efficiency across all departments, providing a clear path forward for the entire team while maintaining high quality standards."
+  },
+  {
+    "id": "1773465720704-3w7mdn",
+    "timestamp": "2026-03-14T05:22:00.704Z",
+    "module": "nds",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 86,
+      "fluency": 89.13906753349929,
+      "clarity": 85.28627192250579,
+      "grammar": 90,
+      "coherence": 85,
+      "tone": 85.50628423848451,
+      "confidence": 82.67475013387806,
+      "volume": 70.23099080872187,
+      "speed": 85,
+      "organization": 80,
+      "context": 85,
+      "problemSolving": 75,
+      "responseTime": 90,
+      "adaptation": 80,
+      "pressure": 85
+    }
+  },
+  {
+    "id": "1773465747272-e6o6dn",
+    "timestamp": "2026-03-14T05:22:27.272Z",
+    "module": "nds",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 85,
+      "fluency": 89.93434082488696,
+      "clarity": 81.24455912214268,
+      "grammar": 90,
+      "coherence": 85,
+      "tone": 83.46710547780975,
+      "confidence": 82.73302351448574,
+      "volume": 76.13169993315714,
+      "speed": 85,
+      "organization": 80,
+      "context": 85,
+      "problemSolving": 75,
+      "responseTime": 90,
+      "adaptation": 80,
+      "pressure": 85
+    }
+  },
+  {
+    "id": "1773465773518-rrzi95",
+    "timestamp": "2026-03-14T05:22:53.518Z",
+    "module": "nds",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 87,
+      "fluency": 88.46719993887228,
+      "clarity": 84.84108167231128,
+      "grammar": 90,
+      "coherence": 85,
+      "tone": 88.28927077343026,
+      "confidence": 86.80749211791958,
+      "volume": 70.3821105290298,
+      "speed": 85,
+      "organization": 80,
+      "context": 85,
+      "problemSolving": 75,
+      "responseTime": 90,
+      "adaptation": 80,
+      "pressure": 85
+    }
+  },
+  {
+    "id": "1773465792133-5molz4",
+    "timestamp": "2026-03-14T05:23:12.133Z",
+    "module": "nds",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 86,
+      "fluency": 89.0242046604102,
+      "clarity": 80.7183252651514,
+      "grammar": 90,
+      "coherence": 85,
+      "tone": 89.9639821170816,
+      "confidence": 89.15863514686991,
+      "volume": 77.50113596383913,
+      "speed": 85,
+      "organization": 80,
+      "context": 85,
+      "problemSolving": 75,
+      "responseTime": 90,
+      "adaptation": 80,
+      "pressure": 85
+    }
+  },
+  {
+    "id": "1773465801564-bxyi86",
+    "timestamp": "2026-03-14T05:23:21.564Z",
+    "module": "nds",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 87,
+      "fluency": 89.76272039842057,
+      "clarity": 89.79249065217577,
+      "grammar": 90,
+      "coherence": 85,
+      "tone": 75.3611076082315,
+      "confidence": 82.52204872243661,
+      "volume": 88.48300171964827,
+      "speed": 85,
+      "organization": 80,
+      "context": 85,
+      "problemSolving": 75,
+      "responseTime": 90,
+      "adaptation": 80,
+      "pressure": 85
+    }
+  },
+  {
+    "id": "1773465805816-6tgguo",
+    "timestamp": "2026-03-14T05:23:25.816Z",
+    "module": "nds",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 86,
+      "fluency": 88.15071871856408,
+      "clarity": 81.64119423487986,
+      "grammar": 90,
+      "coherence": 85,
+      "tone": 79.25846144565648,
+      "confidence": 87.25391546688923,
+      "volume": 71.00112292661647,
+      "speed": 85,
+      "organization": 80,
+      "context": 85,
+      "problemSolving": 75,
+      "responseTime": 90,
+      "adaptation": 80,
+      "pressure": 85
+    }
+  },
+  {
+    "id": "1773465817029-4hmw20",
+    "timestamp": "2026-03-14T05:23:37.029Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465820565-6mxhpm",
+    "timestamp": "2026-03-14T05:23:40.565Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465822795-xgc8sh",
+    "timestamp": "2026-03-14T05:23:42.795Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465823187-g6woe3",
+    "timestamp": "2026-03-14T05:23:43.187Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465823440-izcvav",
+    "timestamp": "2026-03-14T05:23:43.440Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465823595-i2iacv",
+    "timestamp": "2026-03-14T05:23:43.595Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465823968-p1xcig",
+    "timestamp": "2026-03-14T05:23:43.968Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465824151-9insys",
+    "timestamp": "2026-03-14T05:23:44.151Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465824305-ph35dw",
+    "timestamp": "2026-03-14T05:23:44.305Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465824473-u2946r",
+    "timestamp": "2026-03-14T05:23:44.473Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465824620-cr5ytk",
+    "timestamp": "2026-03-14T05:23:44.620Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465824757-j7e1fi",
+    "timestamp": "2026-03-14T05:23:44.757Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465825061-qhabj6",
+    "timestamp": "2026-03-14T05:23:45.061Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465825201-ai6npa",
+    "timestamp": "2026-03-14T05:23:45.201Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465825344-65q9a4",
+    "timestamp": "2026-03-14T05:23:45.344Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465825544-w1qbcd",
+    "timestamp": "2026-03-14T05:23:45.544Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465825780-ywf7dv",
+    "timestamp": "2026-03-14T05:23:45.780Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465826190-tctbxn",
+    "timestamp": "2026-03-14T05:23:46.190Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465826324-rxnj6f",
+    "timestamp": "2026-03-14T05:23:46.324Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465826475-lgvtno",
+    "timestamp": "2026-03-14T05:23:46.475Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465826629-ai33h3",
+    "timestamp": "2026-03-14T05:23:46.629Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465826849-rrvp67",
+    "timestamp": "2026-03-14T05:23:46.849Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465827022-fro3z7",
+    "timestamp": "2026-03-14T05:23:47.022Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465849287-ent738",
+    "timestamp": "2026-03-14T05:24:09.287Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465850840-5oxa6j",
+    "timestamp": "2026-03-14T05:24:10.840Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465851294-wfivj7",
+    "timestamp": "2026-03-14T05:24:11.294Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465852353-fl474i",
+    "timestamp": "2026-03-14T05:24:12.354Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465853349-tk0kde",
+    "timestamp": "2026-03-14T05:24:13.349Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465853900-on02kk",
+    "timestamp": "2026-03-14T05:24:13.900Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465854074-7nrvys",
+    "timestamp": "2026-03-14T05:24:14.074Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465854228-u0egww",
+    "timestamp": "2026-03-14T05:24:14.228Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465854390-tfy2zr",
+    "timestamp": "2026-03-14T05:24:14.390Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465854552-8v5b5i",
+    "timestamp": "2026-03-14T05:24:14.552Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465854701-tyz4m6",
+    "timestamp": "2026-03-14T05:24:14.701Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465854852-4t3ls5",
+    "timestamp": "2026-03-14T05:24:14.852Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465855015-0m0qz8",
+    "timestamp": "2026-03-14T05:24:15.015Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465855176-usewsq",
+    "timestamp": "2026-03-14T05:24:15.176Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465855353-qnkn42",
+    "timestamp": "2026-03-14T05:24:15.353Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465855532-wk1iia",
+    "timestamp": "2026-03-14T05:24:15.532Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465855674-7mhhwp",
+    "timestamp": "2026-03-14T05:24:15.674Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465855957-9g5kj0",
+    "timestamp": "2026-03-14T05:24:15.957Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465856045-f863w7",
+    "timestamp": "2026-03-14T05:24:16.045Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465856243-jr3kre",
+    "timestamp": "2026-03-14T05:24:16.243Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465856407-4pxfxv",
+    "timestamp": "2026-03-14T05:24:16.407Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465856559-u5uoim",
+    "timestamp": "2026-03-14T05:24:16.559Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465856696-017ccq",
+    "timestamp": "2026-03-14T05:24:16.696Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465856842-2s399c",
+    "timestamp": "2026-03-14T05:24:16.842Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465857080-vmwr60",
+    "timestamp": "2026-03-14T05:24:17.080Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465857252-pvz78b",
+    "timestamp": "2026-03-14T05:24:17.252Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465857435-1zj9fs",
+    "timestamp": "2026-03-14T05:24:17.435Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465857574-r3nn8k",
+    "timestamp": "2026-03-14T05:24:17.574Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465857758-5nvie2",
+    "timestamp": "2026-03-14T05:24:17.758Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465857911-0mh1mu",
+    "timestamp": "2026-03-14T05:24:17.911Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465858050-18fekj",
+    "timestamp": "2026-03-14T05:24:18.050Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465858210-qg40gs",
+    "timestamp": "2026-03-14T05:24:18.210Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465858378-qo68ip",
+    "timestamp": "2026-03-14T05:24:18.378Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465858541-64c33q",
+    "timestamp": "2026-03-14T05:24:18.541Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465858706-idhtcb",
+    "timestamp": "2026-03-14T05:24:18.706Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465858842-cvuilx",
+    "timestamp": "2026-03-14T05:24:18.842Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465859002-io1iez",
+    "timestamp": "2026-03-14T05:24:19.002Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465859179-5491pz",
+    "timestamp": "2026-03-14T05:24:19.179Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465859468-94awnx",
+    "timestamp": "2026-03-14T05:24:19.468Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465859637-reu77x",
+    "timestamp": "2026-03-14T05:24:19.637Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465859818-ose2o7",
+    "timestamp": "2026-03-14T05:24:19.818Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465860417-b1j8c0",
+    "timestamp": "2026-03-14T05:24:20.417Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465861017-v5iarn",
+    "timestamp": "2026-03-14T05:24:21.017Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465861752-4xpspl",
+    "timestamp": "2026-03-14T05:24:21.752Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465862356-ulte6q",
+    "timestamp": "2026-03-14T05:24:22.356Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465862527-lh7mi2",
+    "timestamp": "2026-03-14T05:24:22.527Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465862719-bfs0iq",
+    "timestamp": "2026-03-14T05:24:22.719Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465862868-didrah",
+    "timestamp": "2026-03-14T05:24:22.868Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465863047-hr0tjf",
+    "timestamp": "2026-03-14T05:24:23.047Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465863201-2g84dg",
+    "timestamp": "2026-03-14T05:24:23.201Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465863364-xlpyl2",
+    "timestamp": "2026-03-14T05:24:23.364Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465863513-b7n6jz",
+    "timestamp": "2026-03-14T05:24:23.513Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465863676-6yb8su",
+    "timestamp": "2026-03-14T05:24:23.676Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465863836-mz25ic",
+    "timestamp": "2026-03-14T05:24:23.836Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465863984-o39kjv",
+    "timestamp": "2026-03-14T05:24:23.984Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465864147-5nwool",
+    "timestamp": "2026-03-14T05:24:24.147Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465864295-rbi0v0",
+    "timestamp": "2026-03-14T05:24:24.295Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465864484-5pbd2f",
+    "timestamp": "2026-03-14T05:24:24.484Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465864639-fkykoa",
+    "timestamp": "2026-03-14T05:24:24.639Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465864894-qyocgk",
+    "timestamp": "2026-03-14T05:24:24.894Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465865233-7ph1z0",
+    "timestamp": "2026-03-14T05:24:25.233Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465865340-0op4eu",
+    "timestamp": "2026-03-14T05:24:25.340Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465865522-6ek8n6",
+    "timestamp": "2026-03-14T05:24:25.522Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465865678-b0rynr",
+    "timestamp": "2026-03-14T05:24:25.678Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465865871-z3edgt",
+    "timestamp": "2026-03-14T05:24:25.871Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465866035-966dme",
+    "timestamp": "2026-03-14T05:24:26.035Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465866220-ihxzob",
+    "timestamp": "2026-03-14T05:24:26.220Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465866392-3q7f53",
+    "timestamp": "2026-03-14T05:24:26.392Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465866591-7olafs",
+    "timestamp": "2026-03-14T05:24:26.591Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465866792-yewqin",
+    "timestamp": "2026-03-14T05:24:26.792Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465866969-xp4hw7",
+    "timestamp": "2026-03-14T05:24:26.969Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465867187-0lhv8u",
+    "timestamp": "2026-03-14T05:24:27.187Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465867390-sxasiz",
+    "timestamp": "2026-03-14T05:24:27.391Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465867558-291y1r",
+    "timestamp": "2026-03-14T05:24:27.558Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465867702-vctjfj",
+    "timestamp": "2026-03-14T05:24:27.702Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465869047-2p8fi4",
+    "timestamp": "2026-03-14T05:24:29.047Z",
+    "module": "hpas",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "composureScore": 65,
+      "recoveryRate": 60,
+      "persona": "skeptic",
+      "tension": 5
+    }
+  },
+  {
+    "id": "1773465900693-98wb23",
+    "timestamp": "2026-03-14T05:25:00.693Z",
+    "module": "written",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "scenario": "client-escalation",
+      "wordCount": 122,
+      "formality": 0,
+      "clarity": 0,
+      "impact": 0
+    }
+  },
+  {
+    "id": "1773465923828-147ig4",
+    "timestamp": "2026-03-14T05:25:23.828Z",
+    "module": "written",
+    "profile": {
+      "role": "Executive Professional",
+      "industry": "General",
+      "cefr": "B2"
+    },
+    "metrics": {
+      "scenario": "client-escalation",
+      "wordCount": 15,
+      "formality": 0,
+      "clarity": 0,
+      "impact": 0
+    }
+  },
+  {
+    "id": "1773615984194-kjbxul",
+    "timestamp": "2026-03-15T23:06:24.194Z",
+    "module": "simulation",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "difficulty": "Normal",
+      "skills": [],
+      "mri": 84.2,
+      "cefr": "B2",
+      "metrics": {
+        "communication": 0,
+        "voice": 0,
+        "professionalism": 0,
+        "performance": 0
+      },
+      "activeGoals": [
+        "Optimize Turnaround Time (TAT) to < 30s",
+        "Maintain daily neural flow streak"
+      ],
+      "contextPrime": "general"
+    },
+    "metrics": {
+      "score": 72,
+      "cefr": "B2"
+    },
+    "detailedMetrics": {
+      "communication": {
+        "fluency": 68,
+        "grammar": 75,
+        "clarity": 70,
+        "coherence": 74
+      },
+      "voice": {
+        "tone": 65,
+        "confidence": 60,
+        "volume": 80,
+        "speed": 70
+      },
+      "professionalism": {
+        "organization": 72,
+        "context": 70,
+        "problemSolving": 65
+      },
+      "performance": {
+        "responseTime": 85,
+        "adaptation": 60,
+        "pressure": 55
+      }
+    },
+    "transcript": "About the current trajectory about our stakeholder alignment we should use a special core competency and reach with a ROI optimization so in this case for free could be a  Strategic roadmap not to include a  Cross-functional ops but it allso could increase the words in all of yours "
+  },
+  {
+    "id": "1773621007893-s8w2w5",
+    "timestamp": "2026-03-16T00:30:07.893Z",
+    "module": "fundamentals",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "exerciseType": "grammar",
+      "difficulty": "medium",
+      "correct": 1,
+      "cefrTarget": "B2"
+    }
+  },
+  {
+    "id": "1773621010123-xlrrc6",
+    "timestamp": "2026-03-16T00:30:10.123Z",
+    "module": "fundamentals",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "exerciseType": "grammar",
+      "difficulty": "medium",
+      "correct": 1,
+      "cefrTarget": "B2"
+    }
+  },
+  {
+    "id": "1773621012215-0x4ol4",
+    "timestamp": "2026-03-16T00:30:12.215Z",
+    "module": "fundamentals",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "exerciseType": "grammar",
+      "difficulty": "medium",
+      "correct": 1,
+      "cefrTarget": "B2"
+    }
+  },
+  {
+    "id": "1773628270694-wujsz1",
+    "timestamp": "2026-03-16T02:31:10.694Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 57,
+      "similarity": 0,
+      "wordsMatched": 0,
+      "totalWords": 7,
+      "fluency": 86.8911034416347,
+      "clarity": 74.52331364039294,
+      "grammar": 83.79567706138634,
+      "coherence": 75.57356693910683,
+      "tone": 79.27901996098295,
+      "confidence": 66.07592155657937,
+      "volume": 69.02942521347302,
+      "speed": 83.56259685403589,
+      "organization": 75,
+      "context": 80,
+      "problemSolving": 70,
+      "responseTime": 85,
+      "adaptation": 75,
+      "pressure": 70
+    }
+  },
+  {
+    "id": "1773628338172-ao6adr",
+    "timestamp": "2026-03-16T02:32:18.172Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 59,
+      "similarity": 0,
+      "wordsMatched": 0,
+      "totalWords": 7,
+      "fluency": 88.18726143459739,
+      "clarity": 72.00904096174041,
+      "grammar": 82.57751797843996,
+      "coherence": 79.89497571760532,
+      "tone": 83.86107593881873,
+      "confidence": 74.72015529080277,
+      "volume": 76.62421027542712,
+      "speed": 87.18472304392012,
+      "organization": 75,
+      "context": 80,
+      "problemSolving": 70,
+      "responseTime": 85,
+      "adaptation": 75,
+      "pressure": 70
+    }
+  },
+  {
+    "id": "1773628390798-nhsza3",
+    "timestamp": "2026-03-16T02:33:10.798Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 61,
+      "similarity": 0,
+      "wordsMatched": 0,
+      "totalWords": 7,
+      "fluency": 84.14639101930878,
+      "clarity": 85.59345830805283,
+      "grammar": 81.24749658425075,
+      "coherence": 89.57576505632701,
+      "tone": 73.67105074498632,
+      "confidence": 74.81691197609864,
+      "volume": 83.40542946563758,
+      "speed": 87.36657489936094,
+      "organization": 75,
+      "context": 80,
+      "problemSolving": 70,
+      "responseTime": 85,
+      "adaptation": 75,
+      "pressure": 70
+    }
+  },
+  {
+    "id": "1773629191246-255fno",
+    "timestamp": "2026-03-16T02:46:31.246Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 65,
+      "similarity": 0,
+      "wordsMatched": 0,
+      "totalWords": 7,
+      "fluency": 84.92524584769114,
+      "clarity": 88.13456298080519,
+      "grammar": 84.35251079295054,
+      "coherence": 76.62219718600352,
+      "tone": 85.91797381183414,
+      "confidence": 85.48440685384429,
+      "volume": 85.56608738157226,
+      "speed": 74.35189262435621,
+      "organization": 75,
+      "context": 80,
+      "problemSolving": 70,
+      "responseTime": 85,
+      "adaptation": 75,
+      "pressure": 70
+    }
+  },
+  {
+    "id": "1773629191279-nlmosr",
+    "timestamp": "2026-03-16T02:46:31.279Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 63,
+      "similarity": 0,
+      "wordsMatched": 0,
+      "totalWords": 7,
+      "fluency": 88.12290417634664,
+      "clarity": 82.49588254945118,
+      "grammar": 83.33404739686537,
+      "coherence": 79.99918088372148,
+      "tone": 79.50464127305334,
+      "confidence": 79.92964788828156,
+      "volume": 74.7921871814923,
+      "speed": 74.85797547438077,
+      "organization": 75,
+      "context": 80,
+      "problemSolving": 70,
+      "responseTime": 85,
+      "adaptation": 75,
+      "pressure": 70
+    }
+  },
+  {
+    "id": "1773629775916-37yq04",
+    "timestamp": "2026-03-16T02:56:15.916Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 61,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773630110388-sje43e",
+    "timestamp": "2026-03-16T03:01:50.388Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 62,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773630332078-2s99ox",
+    "timestamp": "2026-03-16T03:05:32.078Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 63,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773630636466-cj5zwa",
+    "timestamp": "2026-03-16T03:10:36.466Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 60,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773630674110-rv22b9",
+    "timestamp": "2026-03-16T03:11:14.110Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 59,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773631304715-se7b7e",
+    "timestamp": "2026-03-16T03:21:44.715Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 38,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773631313638-v0vama",
+    "timestamp": "2026-03-16T03:21:53.638Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 46,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773631364732-w8mxr7",
+    "timestamp": "2026-03-16T03:22:44.732Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 40,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773631428781-xsf7ke",
+    "timestamp": "2026-03-16T03:23:48.781Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 37,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773631450238-o4bica",
+    "timestamp": "2026-03-16T03:24:10.238Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 47,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773631573272-3bath1",
+    "timestamp": "2026-03-16T03:26:13.272Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 35,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773631593470-3a6iha",
+    "timestamp": "2026-03-16T03:26:33.470Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 46,
+      "similarity": 0
+    }
+  },
+  {
+    "id": "1773632592038-8ltne8",
+    "timestamp": "2026-03-16T03:43:12.038Z",
+    "module": "nds",
+    "profile": {
+      "role": null,
+      "industry": null,
+      "cefr": "B2"
+    },
+    "metrics": {
+      "score": 47,
+      "similarity": 0
+    }
+  }
+]

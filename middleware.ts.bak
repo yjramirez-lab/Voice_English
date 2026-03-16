@@ -1,0 +1,38 @@
+import { NextRequest, NextResponse } from 'next/server';
+
+/**
+ * Next.js Middleware - EXTREMELY MINIMAL FOR EDGE COMPATIBILITY
+ */
+export async function middleware(request: NextRequest) {
+    const { pathname } = request.nextUrl;
+
+    // 1. DONT run on anything that looks like an asset
+    if (
+        pathname.startsWith('/_next') ||
+        pathname.startsWith('/static') ||
+        pathname.includes('.') ||
+        pathname === '/favicon.ico'
+    ) {
+        return NextResponse.next();
+    }
+
+    // 2. Authentication Layer - Edge Safe
+    const FLUIDEZ_KEY = process.env.FLUIDEZ_ACCESS_KEY;
+    const accessKey = request.cookies.get('FLUIDEZ_ACCESS_KEY')?.value || request.headers.get('x-fluidez-key');
+
+    // If key is configured, verify it
+    const isAuthorized = !FLUIDEZ_KEY || accessKey === FLUIDEZ_KEY;
+
+    if (!isAuthorized && pathname !== '/auth/login') {
+        if (pathname.startsWith('/api/')) {
+            return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+        }
+        // return NextResponse.redirect(new URL('/auth/login', request.url));
+    }
+
+    return NextResponse.next();
+}
+
+export const config = {
+    matcher: ['/((?!api|_next/static|_next/image|favicon.ico).*)', '/api/:path*'],
+};
